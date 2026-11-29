@@ -2,6 +2,10 @@
 
 学んだことを投稿して一覧表示するシンプルな掲示板です。Google Apps Scriptが入力を検証し、スプレッドシートに保存します。最新50件を表示します。投稿は公開されます。個人情報は入力しないでください。
 
+## 公開ページ
+
+[学習メモ掲示板を開く](https://script.google.com/macros/s/AKfycbzlsDRIho_dri0UuNOxWRbiUy-ov2o2Bx-7lTdZpYPKQG6S2q4vU8TKc6waxtBmCMDZ/exec)
+
 ## 公開方法
 
 1. 保存先のスプレッドシートを開き、「拡張機能」→「Apps Script」を選びます。
@@ -16,5 +20,5 @@
 - 作品名：学習メモ掲示板
 - 作品名の説明：学んだことを短いメモとして投稿し、一覧で見られるアプリです。
 - 頑張った所や、工夫した所、見どころなど：授業で学んだフォームとサーバー側の処理を使い、投稿内容を検証してスプレッドシートに保存しました。投稿内容は文字列として表示し、スマートフォンでも使えるようにしました。
-- WebアプリケーションのURL：デプロイ後に記入
+- WebアプリケーションのURL：https://script.google.com/macros/s/AKfycbzlsDRIho_dri0UuNOxWRbiUy-ov2o2Bx-7lTdZpYPKQG6S2q4vU8TKc6waxtBmCMDZ/exec
 - GitHubのURL：https://github.com/samoyed130-zen/webapp
